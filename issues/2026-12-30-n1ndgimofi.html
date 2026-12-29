@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<base target="_blank">
+<title>[ENDTIME] 2026-12-5주차 Watchman 리포트 (12/30 수)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14110d;--paper:#faf7f1;--card:#fff;--sub:#6b6357;--line:#e6dfd2;--gold:#a8812f;--goldl:#f4ecd9;--red:#9b1c1c;--redl:#fbeaea;--amb:#b45309;--ambl:#fdf1e2;--grn:#3f6b4b;--grnl:#e8f1ea;--navy:#1d2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Sans KR','Apple SD Gothic Neo',Pretendard,sans-serif;background:var(--paper);color:var(--ink);font-size:14px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Noto Serif KR',Georgia,serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px 56px}
+/* masthead */
+.mast{background:var(--ink);color:#f3ead7;padding:34px 0 28px;border-bottom:4px solid var(--gold)}
+.mast .wrap{padding-bottom:0}
+.mrow{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.kicker{font-size:11px;letter-spacing:.32em;color:var(--gold);font-weight:700}
+.mast h1{font-family:'Noto Serif KR',serif;font-weight:900;font-size:40px;letter-spacing:-.01em;line-height:1.15;margin-top:8px}
+.mast h1 span{color:var(--gold)}
+.mast .sub{color:#c9bfa9;font-size:13px;margin-top:8px}
+.meta{font-size:12px;color:#c9bfa9;text-align:right;line-height:1.9}
+.meta b{color:#f3ead7;font-weight:500}
+.verse{margin-top:22px;border-top:1px solid #3a3328;padding-top:14px;font-family:'Noto Serif KR',serif;font-size:13.5px;color:#e5dac2}
+.verse em{font-style:normal;color:var(--gold);font-size:12px;margin-left:8px}
+/* section heads */
+h2.sec{display:flex;align-items:center;gap:12px;margin:44px 0 16px;font-size:11.5px;letter-spacing:.22em;color:var(--sub);font-weight:700}
+h2.sec:after{content:"";flex:1;height:1px;background:var(--line)}
+/* verdict */
+.verdict{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;margin-top:30px}
+.vbox{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px 26px}
+.vbox h3{font-family:'Noto Serif KR',serif;font-size:22px;line-height:1.45;font-weight:900;letter-spacing:-.01em}
+.vbox p{margin-top:12px;color:#3a342b;font-size:13.8px}
+.vbox ol{margin:14px 0 0 18px;font-size:13.5px}
+.vbox ol li{margin:6px 0}
+.vbox ol b{color:var(--red)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:4px;padding:14px 14px 12px}
+.kpi .n{font-family:'Noto Serif KR',serif;font-size:26px;font-weight:900;line-height:1.1}
+.kpi .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.5}
+.kpi a{color:var(--gold);font-size:11px;font-weight:700}
+/* board */
+.board{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:8px 22px}
+.brow{display:grid;grid-template-columns:24px 170px 1fr;gap:16px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+.brow:last-child{border-bottom:0}
+.brow .no{font-family:'Noto Serif KR',serif;font-weight:900;color:var(--gold);font-size:16px}
+.brow .t{font-weight:700}
+.meter{height:8px;background:#efe9dd;border-radius:8px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:8px}
+.lv{font-size:10.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:3px;margin-left:6px;vertical-align:1px}
+.L3{background:var(--redl);color:var(--red)}.L2{background:var(--ambl);color:var(--amb)}.L1{background:var(--grnl);color:var(--grn)}
+.i3{background:var(--red);width:85%}.i2{background:var(--amb);width:58%}.i1{background:var(--grn);width:32%}
+.brow .c{color:#4a4337;font-size:12.5px}
+.note{font-size:11.5px;color:var(--sub);margin-top:10px}
+/* topic */
+.topic{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.th{display:flex;align-items:baseline;gap:14px;padding:18px 24px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#fff 0,#fbf8f2 100%)}
+.th .num{font-family:'Noto Serif KR',serif;font-size:34px;font-weight:900;color:var(--gold);line-height:1}
+.th h3{font-family:'Noto Serif KR',serif;font-size:21px;font-weight:900}
+.th .scope{font-size:12px;color:var(--sub);margin-left:auto;text-align:right;max-width:46%}
+.tb{display:grid;grid-template-columns:1fr 280px}
+.news{padding:6px 24px 18px}
+.item{padding:16px 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.d{font-size:11px;color:var(--sub);letter-spacing:.04em}
+.item h4{font-size:15.5px;font-weight:700;line-height:1.5;margin:3px 0 6px}
+.item h4 a:hover{color:var(--red);text-decoration:underline}
+.item h4 a:after{content:" ↗";font-size:.7em;color:var(--gold)}
+.item p{font-size:13.3px;color:#3a342b}
+.src{font-size:11.5px;color:var(--sub);margin-top:7px}
+.src a{color:var(--navy);text-decoration:underline;text-underline-offset:2px}
+.b{display:inline-block;font-size:10px;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:6px;vertical-align:2px}
+.bA{background:#e6efe8;color:#2f5d3c}.bB{background:#e7ecf4;color:#2a4466}.bC{background:var(--ambl);color:var(--amb)}
+.nil{font-size:12.5px;color:var(--sub);background:#f7f3ea;border-left:3px solid var(--line);padding:8px 12px;margin-top:12px}
+.side{background:#fbf8f2;border-left:1px solid var(--line);padding:18px 20px}
+.side h5{font-size:10.5px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:8px}
+.side ul{list-style:none;font-size:12.6px;color:#3a342b}
+.side li{padding:5px 0 5px 14px;position:relative}
+.side li:before{content:"";position:absolute;left:0;top:13px;width:6px;height:1px;background:var(--gold)}
+.side .scr{margin-top:16px;border-top:1px solid var(--line);padding-top:12px;font-family:'Noto Serif KR',serif;font-size:13px}
+.side .scr span{display:block;font-family:'Noto Sans KR',sans-serif;font-size:11.5px;color:var(--sub);margin-top:4px}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:12.8px;background:var(--card);border:1px solid var(--line)}
+th{background:var(--ink);color:#f3ead7;text-align:left;font-weight:500;font-size:11.5px;letter-spacing:.06em;padding:9px 12px}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.k{font-weight:700;white-space:nowrap}
+.arrow{font-weight:700}.up{color:var(--red)}.fl{color:var(--sub)}.dn{color:var(--grn)}
+/* sources */
+.srcs{columns:2;column-gap:28px;font-size:12px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px 22px}
+.srcs div{break-inside:avoid;margin-bottom:10px}
+.srcs b{display:block;font-size:11px;letter-spacing:.14em;color:var(--gold);margin-bottom:3px}
+.srcs a{color:var(--navy);text-decoration:underline;text-underline-offset:2px;display:block;line-height:1.6}
+.principle{margin-top:18px;font-size:12px;color:var(--sub);background:var(--goldl);border:1px solid #e9dcbc;border-radius:4px;padding:14px 18px}
+/* infographics */
+.viz{margin:18px 0 6px;background:#fbf8f2;border:1px solid var(--line);border-radius:4px;padding:16px 18px}
+.viz .vt{font-size:10.5px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
+.viz .vt span{letter-spacing:0;color:var(--sub);font-weight:400}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vlab{font-size:12px;font-weight:700;margin-bottom:8px}
+.tl{display:flex;position:relative;margin:6px 0 2px}
+.tl:before{content:"";position:absolute;left:6px;right:6px;top:7px;height:2px;background:var(--line)}
+.tl .st{flex:1;position:relative;padding-top:22px;font-size:11px;line-height:1.45;color:#3a342b;padding-right:6px}
+.tl .st:before{content:"";position:absolute;top:1px;left:0;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--gold)}
+.tl .st.now:before{background:var(--red);border-color:var(--red);box-shadow:0 0 0 4px var(--redl)}
+.tl .st.fut:before{border-style:dashed;border-color:#b9ae98}
+.tl .st b{display:block;font-size:11.5px;color:var(--ink)}
+.tl .st.now b{color:var(--red)}
+.hb{display:grid;grid-template-columns:92px 1fr 54px;gap:8px;align-items:center;font-size:11.5px;margin:7px 0}
+.hb .tr{height:14px;background:#efe9dd;border-radius:2px;position:relative;overflow:hidden}
+.hb .tr i{position:absolute;top:0;bottom:0;left:0;background:var(--ink)}
+.hb .tr i.g{background:var(--gold)}.hb .tr i.r{background:var(--red)}.hb .tr i.m{background:#c9a35a;opacity:.55}
+.hb b{text-align:right;font-size:12px}
+.dv{display:grid;grid-template-columns:70px 1fr 1fr 48px;align-items:center;font-size:11.5px;margin:6px 0}
+.dv .l,.dv .r{height:13px;position:relative}
+.dv .l{border-right:1px solid #8c8270}
+.dv .l i{position:absolute;right:0;top:0;bottom:0;background:var(--grn)}
+.dv .r i{position:absolute;left:0;top:0;bottom:0;background:var(--red)}
+.dv b{text-align:right}
+.steps{display:flex;gap:6px;align-items:stretch}
+.steps .s{flex:1;background:#fff;border:1px solid var(--line);border-radius:3px;padding:10px 8px;font-size:11px;text-align:center;position:relative;line-height:1.45}
+.steps .s b{display:block;font-size:12px;margin-bottom:2px}
+.steps .s.done{border-color:#cdbb8f;background:var(--goldl)}
+.steps .s.now{border:2px solid var(--red);background:var(--redl)}
+.steps .s.now b{color:var(--red)}
+.steps .s .tag{display:inline-block;margin-top:4px;font-size:9.5px;font-weight:700;letter-spacing:.08em;color:var(--red)}
+.lanes .ln{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center;margin:10px 0}
+.lanes .nm{font-size:12px;font-weight:700}
+.lanes .nm span{display:block;font-size:10.5px;color:var(--sub);font-weight:400}
+.lanes .tl{margin:0}
+.mx{width:100%;border-collapse:collapse;font-size:11.5px;background:transparent;border:0}
+.mx th{background:transparent;color:var(--sub);font-weight:700;font-size:10.5px;padding:4px 6px;border-bottom:1px solid var(--ink);text-align:center}
+.mx th:first-child{text-align:left}
+.mx td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:center}
+.mx td:first-child{text-align:left;font-weight:700}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%}
+.d3{background:var(--red)}.d2{background:var(--gold)}.d1{border:1.5px solid #b9ae98}
+.pairs{display:none}
+.pr{display:grid;grid-template-columns:62px 1fr 62px;align-items:center;gap:6px;margin:9px 0}
+.pr .n{font-size:11.5px;font-weight:700;color:#fff;text-align:center;border-radius:14px;padding:4px 0}
+.pr .ln{position:relative;text-align:center;font-size:11px;color:#3a342b}
+.pr .ln:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:var(--w) solid var(--c)}
+.pr .ln span{position:relative;background:#fbf8f2;padding:0 6px}
+.cap{font-size:10.5px;color:var(--sub);margin-top:8px}
+svg text{font-family:'Noto Sans KR',sans-serif}
+.kush{margin:18px 0 6px;border:1px solid #1d2a3a;border-radius:4px;overflow:hidden;background:#fff}
+.kush .kh{background:#1d2a3a;color:#f3ead7;padding:12px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.kush .kh b{font-family:'Noto Serif KR',serif;font-size:17px}
+.kush .kh span{font-size:11px;color:#c9bfa9;letter-spacing:.08em}
+.kush .kb{display:grid;grid-template-columns:1.25fr 1fr}
+.kush .kl{padding:14px 18px;border-right:1px solid var(--line)}
+.kush .kr{padding:14px 18px;background:#f6f8fb}
+.kt{list-style:none;font-size:12.3px}
+.kt li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.kt li:last-child{border-bottom:0}
+.kt .dt{font-weight:700;color:#1d2a3a}
+.kt .hot .dt{color:var(--red)}
+.kush .tg{display:inline-block;font-size:9.5px;font-weight:700;padding:0 5px;border-radius:2px;margin-right:4px;vertical-align:1px}
+.tgM{background:var(--redl);color:var(--red)}.tgU{background:#e7ecf4;color:#2a4466}.tgB{background:var(--goldl);color:#7a5c1c}
+.kt a{color:var(--navy);text-decoration:underline;text-underline-offset:2px;font-size:11px}
+.kr .vlab{margin-top:2px}
+.kr .hb{grid-template-columns:110px 1fr 58px}
+@media(max-width:820px){.kush .kb{grid-template-columns:1fr}.kush .kl{border-right:0}}
+@media(max-width:600px){.meta{text-align:left}.mrow{align-items:flex-start}
+.brow{grid-template-columns:22px 1fr;gap:4px 10px}.brow .t{grid-column:2}.brow .c{grid-column:2}
+.viz svg.rel{display:none}.pairs{display:block!important}
+.tl{flex-direction:column}.tl:before{left:6px;right:auto;top:8px;bottom:8px;width:2px;height:auto}.tl .st{padding:0 0 12px 26px}.tl .st:before{top:3px}.tl .st b{display:inline;margin-right:6px}
+.lanes .ln{grid-template-columns:1fr}
+.kpis{grid-template-columns:1fr 1fr}.viz .vt{flex-direction:column}}
+footer{margin-top:36px;border-top:2px solid var(--ink);padding-top:14px;font-size:11px;color:var(--sub);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.verdict,.tb,.vgrid{grid-template-columns:1fr}.steps{flex-wrap:wrap}.steps .s{flex:1 1 40%}.side{border-left:0;border-top:1px solid var(--line)}.brow{grid-template-columns:24px 140px 1fr}.srcs{columns:1}.mast h1{font-size:30px}.th .scope{display:none}}
+@media print{body{background:#fff}.topic{break-inside:avoid}}
+@media(max-width:600px){.brow{grid-template-columns:22px minmax(0,1fr)}.brow .lv{margin-left:0;margin-right:6px}}
+</style>
+</head>
+<body>
+<header class="mast">
+ <div class="wrap">
+  <div class="mrow">
+   <div>
+    <div class="kicker">ENDTIME DESK</div>
+    <h1>마지막 때의 징조<br><span>WEEKLY WATCHMAN BRIEF</span></h1>
+   </div>
+   <div class="meta">
+    <b>2026년 12월 5주차 · 수요일판</b><br>
+    관측 기간 2026.12.28(월) 07:00 – 12.30(수) 07:00<br>
+    발행 2026.12.30(수) KST<br>
+    분류 ENDTIME · 제16호
+   </div>
+  </div>
+  <div class="verse">“이와 같이 너희도 이 모든 일을 보거든 인자가 가까이 곧 문 앞에 이른 줄 알라” <em>마태복음 24:33</em></div>
+ </div>
+</header>
+
+<main class="wrap">
+
+<section class="verdict">
+ <div class="vbox">
+  <div class="kicker" style="color:var(--red)">THIS ISSUE'S VERDICT</div>
+  <h3>미국이 쿠바를 쳤다 — 안보리는 둘로 갈렸고, 중동에서는 “직접 대화”와 “기뢰·드론”이 동시에 오갔다</h3>
+  <p>미국은 28일 새벽 아바나의 군 시설과 해군 조선소를 정밀 타격했습니다. 쿠바는 미국과 단교했고, 러시아·중국의 요청으로 열린 안보리 긴급회의에서 구테흐스 총장과 영·프는 국제법 위반이라고 했습니다. 중동에서는 밴스·베선트가 이란에 “중재자 없는 직접 대화”를 제안한 편지가 공개됐지만 이란은 봉쇄 해제가 먼저라며 응하지 않았고, 오만 앞바다에서 유조선 피격으로 인도인 선원이 숨졌습니다. 러–우는 30~31일 포로 700명씩을 맞교환합니다. 폴란드 우치에서는 교황이 축복한 떼제 초교파 청년 모임이 시작됐습니다.</p>
+  <ol>
+   <li><b>평화협정·쿠슈너</b> — 밴스·베선트 대이란 서한 공개 · 걸프 유조선 연쇄 피격 · 아이젠코트 첫 UAE 방문 준비</li>
+   <li><b>3차 대전 징조</b> — 미국의 쿠바 타격·쿠바 단교 · 안보리에서 러·중 “정글의 법칙” 비판 · 포로 700:700 교환</li>
+   <li><b>통제·종교</b> — 말레이시아 외국인 생체 디지털ID 1/1 · 떼제 초교파 유럽 청년 모임에 교황 메시지</li>
+  </ol>
+ </div>
+ <div class="kpis">
+  <div class="kpi"><div class="n">700 : 700</div><div class="l">12/30~31 러–우 포로 맞교환 규모(러 의원 발표) <a href="https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap">Euronews ↗</a></div></div>
+  <div class="kpi"><div class="n">53척</div><div class="l">미국 봉쇄로 이란 연안에 묶인 원유 적재 유조선(UANI) <a href="https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954">Gulf News ↗</a></div></div>
+  <div class="kpi"><div class="n">14,001명</div><div class="l">콩고 에볼라 누적 확진(사망 7,066명) <a href="https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo">Al Jazeera ↗</a></div></div>
+  <div class="kpi"><div class="n">1명</div><div class="l">쿠바가 밝힌 미 공습 부상자 — 그러나 결과는 단교 <a href="https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba">Al Jazeera ↗</a></div></div>
+ </div>
+</section>
+
+<h2 class="sec">WATCHMAN BOARD · 8대 영역 신호</h2>
+<div class="board">
+ <div class="brow"><span class="no">1</span><span class="t">이스라엘 평화 협정</span><span class="c"><span class="lv L3">경계</span> 美 대이란 ‘직접 대화’ 서한, 이란 거부 · 오만 앞 유조선 피격 선원 사망 · 아이젠코트 UAE 방문 준비</span></div>
+ <div class="brow"><span class="no">2</span><span class="t">제3성전</span><span class="c"><span class="lv L1">관찰</span> 신규 없음</span></div>
+ <div class="brow"><span class="no">3</span><span class="t">제3차 세계대전 징조</span><span class="c"><span class="lv L3">경계</span> 미국, 쿠바 군 시설 타격 · 쿠바 단교 · 안보리 긴급회의 · 젤렌스키 “새해 전 대공습”</span></div>
+ <div class="brow"><span class="no">4</span><span class="t">통제사회</span><span class="c"><span class="lv L2">주의</span> 말레이시아 외국인 생체 디지털ID 1/1 · 네덜란드 법원, 메타 스마트글라스 판매 중단 명령</span></div>
+ <div class="brow"><span class="no">5</span><span class="t">짐승의 표의 시대(화폐)</span><span class="c"><span class="lv L2">주의</span> 美 재무부 GENIUS법 주(州) 규정 확정 · EU, 키르기스 암호자산 업체 전면 거래 금지(1/7)</span></div>
+ <div class="brow"><span class="no">6</span><span class="t">자연재해 · 전염병</span><span class="c"><span class="lv L3">경계</span> 에볼라 확진 14,000명 돌파 · 의료시설 공격 130건+ · M6+ 확인 없음</span></div>
+ <div class="brow"><span class="no">7</span><span class="t">종교 통합 · 가톨릭</span><span class="c"><span class="lv L2">주의</span> 폴란드 우치 떼제 초교파 청년 모임 개막 · 교황 “공동의 에큐메니컬 모임”</span></div>
+ <div class="brow"><span class="no">8</span><span class="t">세계 주요 인사 발언</span><span class="c"><span class="lv L3">경계</span> 트럼프 “호르무즈 완전 장악” · 구테흐스 “국제법 위반” · 中 “정글의 법칙” · 쿠슈너 “포로 3,400명”</span></div>
+ <p class="note">신호 단계는 편집진의 판단 지표이며, 예언의 성취 여부를 단정하지 않습니다. 경계 = 실제 사건이 위기 수준으로 진행 / 주의 = 제도·기술·발언이 실제로 진전 / 관찰 = 배경 흐름 유지.</p>
+</div>
+
+<!-- 1 -->
+<section class="topic">
+ <div class="th"><span class="num">01</span><h3>이스라엘 평화 협정</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 미–이란 ‘직접 대화’ 제안의 구조 <span>출처: Axios 보도 인용(Antiwar.com, 12/27) · Gulf News(12/29)</span></div>
+<table class="mx"><tr><th>쟁점</th><th>미국(밴스·베선트 서한)</th><th>이란</th></tr>
+<tr><td>대화 방식</td><td>중재자 없이 직접, “며칠 안에”</td><td>직접 대화 거부</td></tr>
+<tr><td>제재·봉쇄</td><td>대화 시작해도 즉시 완화 없음</td><td>제재·항만 봉쇄 해제가 먼저</td></tr>
+<tr><td>호르무즈</td><td>트럼프 “우리가 완전 장악”</td><td>허가 항로·관제 조율 요구</td></tr>
+<tr><td>근거</td><td>“미국에 계획이 있다”</td><td>6월 양해각서 이행 요구</td></tr></table>
+<p class="cap">서한은 12월 5일자로, 27일 공개됐습니다. 이란 언론은 왓츠앱 연락처까지 적혀 있었지만 응답하지 않았다고 전했습니다.</p></div>
+<div class="kush"><div class="kh"><b>KUSHNER WATCH · 제러드 쿠슈너 동향</b><span>미 평화특사 · 평화위원회 설계자 · Affinity Partners 대표</span></div>
+<div class="kb"><div class="kl"><div class="vlab">지난 호 이후 활동 <span style="font-weight:400;color:var(--sub);font-size:11px">— <span class="tg tgM">중동</span><span class="tg tgU">우크라</span><span class="tg tgB">사업</span></span></div>
+<ul class="kt">
+<li class="hot"><span class="dt">12/29</span><span><span class="tg tgU">우크라</span>러 의원 “12/30~31 포로 700 대 700 교환” — 쿠슈너가 명절 전 목표로 내건 누적 3,400명(역대 최대) 교환의 2단계 <a rel="noopener" href="https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap">Euronews</a></span></li>
+<li><span class="dt">12/29</span><span><span class="tg tgU">우크라</span>새해(12/31~1/2)·정교회 성탄(1/6~8) 휴전 준비 — 젤렌스키는 그 전에 러시아 대공습 징후가 있다고 경고 <a rel="noopener" href="https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns">Euronews</a></span></li>
+<li><span class="dt">—</span><span><span class="tg tgM">중동</span>이란 직접 대화 서한은 밴스·베선트 명의 — 쿠슈너 관여 여부는 보도되지 않음</span></li>
+<li><span class="dt">—</span><span><span class="tg tgB">사업</span>Affinity Partners 신규 공시·의회 조사 진전 보도 없음</span></li>
+</ul></div>
+<div class="kr"><div class="vlab">쿠슈너 포로 교환 계산표</div>
+<div class="tl"><div class="st"><b>12/15–16</b>1단계 2,004명(완료)</div><div class="st"><b>12/30–31</b>2단계 700+700명 예정</div><div class="st fut"><b>목표</b>누적 약 3,400명</div><div class="st fut"><b>12/31–1/2</b>새해 휴전</div><div class="st fut"><b>1/6–8</b>정교회 성탄 휴전</div></div>
+<p class="cap">2단계가 이행되면 누적 3,404명으로, 쿠슈너가 말한 목표와 맞아떨어집니다. 실제 교환은 다음 호에서 확인합니다.</p></div></div></div>
+   <div class="item"><div class="d">2026.12.27 공개 · 미국–이란</div>
+    <h4><a rel="noopener" href="https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/">밴스·베선트, 이란에 “중재자 없이 며칠 안에 직접 대화” 서한 — 이란은 “봉쇄 해제가 먼저”</a><span class="b bB">B</span></h4>
+    <p>Axios와 이스라엘 채널12가 보도한 서한은 대화를 시작해도 제재·봉쇄를 즉시 풀지 않겠다고 밝혔습니다. 이란 외무부는 요구가 충족되지 않으면 직접 협상은 없다고 했습니다. 29일에는 이스라엘 국가안보 측 인사가 밴스 부통령을 만나 이란 문제를 논의할 예정이라고 보도됐습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/">Antiwar.com(Axios 인용)</a> · <a rel="noopener" href="https://eaworldview.com/2026/12/us-war-on-iran-vance-bessent-seek-talks-with-tehran/">EA WorldView</a> · <a rel="noopener" href="https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640">JPost</a></div></div>
+   <div class="item"><div class="d">2026.12.28–29 · 걸프·호르무즈</div>
+    <h4><a rel="noopener" href="https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954">오만 앞바다 유조선 연쇄 피격, 인도인 선원 사망 — 트럼프 “호르무즈 완전 장악, 이란과 몇 달째 싸우지 않아”</a><span class="b bB">B</span></h4>
+    <p>‘오션 프리덤’호가 드론에 맞아 선원 1명이 숨졌고, 카타르 LNG선 ‘부 삼라’와 다른 유조선들도 피격됐습니다. 미 중부사령부는 기뢰 부설용으로 의심되는 이란 무인정을 파괴했습니다. 브렌트유는 배럴당 90달러대입니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954">Gulf News</a> · <a rel="noopener" href="https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/">gCaptain</a></div></div>
+   <div class="item"><div class="d">2026.12.29 · 아브라함 협정</div>
+    <h4><a rel="noopener" href="https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640">이스라엘–UAE, 관계 심화 추진 — 아이젠코트 첫 아부다비 방문 준비</a><span class="b bB">B</span></h4>
+    <p>아이젠코트 총리는 12월 20일 무함마드 빈 자이드 대통령과 첫 통화를 한 데 이어 첫 방문을 조율하고 있습니다. 아브라함 협정 회원국과의 정상외교가 사우디 수교 협상의 사전 단계가 될지 주목됩니다. 같은 날 이스라엘군은 레바논 국경 안보구역과 가자 북부에서 공습을 이어 갔습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640">JPost 라이브</a> · <a rel="noopener" href="https://www.wam.ae/en/article/17l1t75-uae-president-israeli-prime-minister-discuss">WAM(12/20 통화)</a></div></div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>1/1 호르무즈 이스라엘 기항선 통과 금지 시행</li>
+    <li>아이젠코트 아부다비 방문 날짜</li>
+    <li>이란의 서한 공식 답신 여부</li>
+    <li>포로 700:700 교환 실제 이행</li>
+   </ul>
+   <div class="scr">살전 5:3 · 단 11:40<span>“평안하다” 할 때, 남방 왕과 북방 왕의 충돌</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 2 -->
+<section class="topic">
+ <div class="th"><span class="num">02</span><h3>이스라엘 제3성전</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 성전 징조 점검표 <span>편집 정리(지난 호까지 보도 기준)</span></div>
+<table class="mx"><tr><th>항목</th><th>현재 상태</th><th>신호</th></tr>
+<tr><td>붉은 암소</td><td>2028 여름 감람산 의식 목표, 새 진전 없음</td><td><span class="dot d2"></span></td></tr>
+<tr><td>성전산 정책</td><td>새 정부 지침 미발표</td><td><span class="dot d1"></span></td></tr>
+<tr><td>정치 환경</td><td>벤그비르, 의회 아동권리위원장 맡아 — 성전산 관련 발언 없음</td><td><span class="dot d1"></span></td></tr>
+<tr><td>제사장·트램·건축</td><td>새 보도 없음</td><td><span class="dot d1"></span></td></tr></table>
+<p class="cap">◐ 진전 ○ 관찰. 성전산 방문을 주도해 온 벤그비르는 이번 기간 의회 위원회 활동에 집중했습니다.</p></div>
+   <div class="nil">관측 기간(12/28~30) 안에 성전산 방문·기도, 붉은 암소, 제사장, 트램, 건축과 관련한 새 보도는 확인하지 못했습니다.</div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>새 정부의 성전산 첫 지침</li>
+    <li>새해 성전산 방문 집계</li>
+    <li>감람산 의식 부지 인허가</li>
+   </ul>
+   <div class="scr">민 19:2 · 살후 2:4<span>정결의 규례와 성전에 앉는 자에 대한 경고</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 3 -->
+<section class="topic">
+ <div class="th"><span class="num">03</span><h3>제3차 세계대전 징조</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 쿠바 타격 후 안보리 지형 <span>출처: Al Jazeera(12/29)</span></div>
+<div class="pairs" style="display:block">
+<div class="pr"><span class="n" style="background:#1d2a3a">미국</span><span class="ln" style="--w:4px;--c:#9b1c1c"><span>“대통령은 의무를 다했다”</span></span><span class="n" style="background:#9b1c1c">쿠바</span></div>
+<div class="pr"><span class="n" style="background:#6b6357">러시아</span><span class="ln" style="--w:3px;--c:#9b1c1c"><span>“정권 무력 전복 노선”</span></span><span class="n" style="background:#1d2a3a">미국</span></div>
+<div class="pr"><span class="n" style="background:#6b6357">중국</span><span class="ln" style="--w:3px;--c:#9b1c1c"><span>“정글의 법칙”</span></span><span class="n" style="background:#1d2a3a">미국</span></div>
+<div class="pr"><span class="n" style="background:#3f6b4b">영국·프랑스</span><span class="ln" style="--w:2px;--c:#a8812f"><span>“근거 없어 지지 못해”</span></span><span class="n" style="background:#1d2a3a">미국</span></div>
+<div class="pr"><span class="n" style="background:#a8812f">콜롬비아</span><span class="ln" style="--w:2px;--c:#3f6b4b"><span>타격 지지</span></span><span class="n" style="background:#1d2a3a">미국</span></div>
+</div>
+<p class="cap">미국의 전통 동맹인 영·프까지 지지를 거부했습니다. 결의안 표결은 보도되지 않았습니다.</p></div>
+   <div class="item"><div class="d">2026.12.28 · 미국–쿠바</div>
+    <h4><a rel="noopener" href="https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba">미국, 아바나 군 시설·해군 조선소 ‘정밀 타격’ — 쿠바는 미국과 단교, 미 외교관 추방</a><span class="b bA">A</span></h4>
+    <p>공격은 현지 시각 새벽 3시에 시작됐고, 트럼프는 쿠바의 드론·미사일 계획을 “제거”하려 했다고 밝혔습니다. 다만 임박한 공격의 증거는 없었다고 인정했습니다. 쿠바는 1명이 다쳤다고 했고, 추가 공격에는 강력히 대응하겠다고 했습니다. 민주당이 다수인 새 의회는 1월 초 개원해 전쟁권한 결의를 다룰 수 있습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba">Al Jazeera</a> · <a rel="noopener" href="https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions">AP(PBS)</a> · <a rel="noopener" href="https://www.cbsnews.com/news/cuba-us-military-strikes/">CBS News</a></div></div>
+   <div class="item"><div class="d">2026.12.29 · 유엔 안보리</div>
+    <h4><a rel="noopener" href="https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law">러·중 요청 안보리 긴급회의 — 구테흐스 “국제법 위반”, 영·프도 지지 거부</a><span class="b bA">A</span></h4>
+    <p>러시아 대사는 미국이 중남미를 “뒷마당”으로 여긴다고 했고, 중국 대사는 베네수엘라·이란에 이은 미국의 작전을 들어 “정글의 법칙”이라고 비판했습니다. 미국 왈츠 대사는 공격받을 때까지 기다릴 필요가 없다고 맞섰습니다. 러·중이 한목소리로 미국을 겨냥하는 구도가 다시 드러났습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law">Al Jazeera</a> · <a rel="noopener" href="https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack">NPR</a></div></div>
+   <div class="item"><div class="d">2026.12.28–29 · 러시아–우크라이나</div>
+    <h4><a rel="noopener" href="https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns">젤렌스키 “새해 휴전 전 대공습 준비” — 수미주 쇼스트카 드론 공격 3명 사망</a><span class="b bA">A</span></h4>
+    <p>드론 한 대는 대피소 입구 근처에 떨어졌습니다. 크렘린은 전쟁을 끝낼 뜻을 보이지 않고 있으며, 남은 두 차례 휴전과 포로 교환만 일정대로 진행되고 있습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns">Euronews</a> · <a rel="noopener" href="https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap">Euronews</a></div></div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>트럼프 “1단계가 끝이 아니다” — 쿠바 추가 타격 여부</li>
+    <li>러시아의 쿠바 지원 수위</li>
+    <li>새해 휴전 직전 러시아 대공습</li>
+   </ul>
+   <div class="scr">마 24:6–7 · 겔 38:2–6<span>난리의 소문, 북방 연합의 결집</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 4 -->
+<section class="topic">
+ <div class="th"><span class="num">04</span><h3>통제사회</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 연말 생체·신원 통제의 두 방향 <span>출처: Biometric Update · Al Jazeera</span></div>
+<div class="steps"><div class="s now"><b>말레이시아</b>1/1부터 외국인 방문객에 생체 기반 디지털ID 번호 부여<span class="tag">● “한 사람, 하나의 디지털 신원”</span></div><div class="s now"><b>미국</b>이민단속 얼굴인식 앱 아동 사용 — 강제 근거 불분명 후속 보도</div><div class="s done"><b>네덜란드</b>법원, 몰래 촬영 우려로 메타 스마트글라스 판매 중단 명령</div></div>
+<p class="cap">국경에서는 생체 신원 연결이 확대되고, 법원에서는 착용형 카메라에 제동이 걸리는 흐름이 동시에 나타났습니다.</p></div>
+   <div class="item"><div class="d">2026.12.28 · 말레이시아</div>
+    <h4><a rel="noopener" href="https://www.biometricupdate.com/202612/malaysia-links-foreign-travelers-biometrics-to-unique-immigration-ids">말레이시아, 1월 1일부터 외국인 방문객 생체정보를 고유 디지털ID에 연결</a><span class="b bB">B</span></h4>
+    <p>출입국 앱 MyNIISe 이용자에게 생체정보와 연결된 외국인 디지털ID(FDID)를 부여합니다. 앱 사용은 선택이고 여권·비자를 대체하지는 않지만, “한 사람, 하나의 디지털 신원” 원칙을 내세웠습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.biometricupdate.com/202612/malaysia-links-foreign-travelers-biometrics-to-unique-immigration-ids">Biometric Update</a></div></div>
+   <div class="item"><div class="d">2026.12.24 · 네덜란드(지난 호 미수록 배경)</div>
+    <h4><a rel="noopener" href="https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears">네덜란드 법원, 메타 스마트글라스 판매 중단 명령 — “촬영 알림등으로는 부족”</a><span class="b bA">A</span></h4>
+    <p>암스테르담 법원은 레이밴·오클리 메타 안경이 주변 사람이 모르게 촬영할 수 있다며 판매를 멈추라고 했습니다. 착용형 기기의 상시 촬영에 사법부가 제동을 건 첫 사례로 꼽힙니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears">Al Jazeera</a> · <a rel="noopener" href="https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html">CNBC</a></div></div>
+   <div class="nil">뉴럴링크, 중국 감시기술, 미국 프리덤 시티의 새 보도는 관측 기간 안에 확인하지 못했습니다.</div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>독일 디지털신원 지갑 출시(1/2)</li>
+    <li>말레이시아 FDID 시행 첫 주</li>
+    <li>메타의 항소 여부</li>
+   </ul>
+   <div class="scr">계 13:16–17<span>모든 자에게 표를 받게 하는 체제</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 5 -->
+<section class="topic">
+ <div class="th"><span class="num">05</span><h3>짐승의 표의 시대 — 화폐의 변화</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 2027년 1월 화폐 규제 달력 <span>출처: 美 재무부 · CryptoTicker</span></div>
+<div class="tl"><div class="st"><b>12/17</b>EU 대러 22차 제재 채택 — 루블 연동 코인 A7A5 겨냥</div><div class="st"><b>12/23</b>美 재무부 GENIUS법 주(州) 규제 최종 규칙</div><div class="st fut"><b>1/7</b>EU 기업, 키르기스 소재 모든 암호자산 업체와 거래 금지</div><div class="st fut"><b>1/18</b>GENIUS법 본격 시행</div><div class="st fut"><b>~12개월</b>기존 주 인가 발행사 전환 유예</div></div>
+<p class="cap">한 나라의 암호자산 업체 전체를 막는 제재는 EU가 처음 쓰는 수단입니다. 화폐 통로를 국가 단위로 열고 닫는 시대가 시작됐습니다.</p></div>
+   <div class="item"><div class="d">2026.12.23 · 미국(지난 호 미수록 배경)</div>
+    <h4><a rel="noopener" href="https://home.treasury.gov/news/press-releases/sb0721">美 재무부, GENIUS법 최종 규칙 — 발행액 100억 달러 이하 스테이블코인은 주 규제 선택 가능</a><span class="b bA">A</span></h4>
+    <p>주의 규제 체계가 연방과 “실질적으로 비슷한지” 판단하는 원칙을 정했고, 기존 주 인가 발행사에 최대 12개월의 전환 기간을 줬습니다. 각 주는 스테이블코인 인증심사위원회에 인증서를 내야 합니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://home.treasury.gov/news/press-releases/sb0721">美 재무부 보도자료</a></div></div>
+   <div class="item"><div class="d">2026.12.29 보도 · EU</div>
+    <h4><a rel="noopener" href="https://cryptoticker.io/en/crypto-market-december-29-2026/">EU, 1월 7일부터 키르기스스탄 소재 모든 암호자산 업체와 거래 금지 — 루블 스테이블코인 A7A5 우회망 차단</a><span class="b bC">C</span></h4>
+    <p>12월 17일 채택된 대러 22차 제재의 일부입니다. 제재 명단에 없는 업체까지 국가 단위로 막는 첫 조치라고 체이널리시스가 평가했습니다. 쿠코인 등 개별 플랫폼은 12월 18일부터 거래가 막혔습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://cryptoticker.io/en/crypto-market-december-29-2026/">CryptoTicker</a></div></div>
+   <div class="nil">한국 원화 스테이블코인·프로젝트 한강, 타국 CBDC 도입의 새 발표는 관측 기간 안에 확인하지 못했습니다.</div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>GENIUS법 시행(1/18) 전 OCC 규정</li>
+    <li>한국은행 2027 통화정책 계획 원문</li>
+    <li>디지털자산기본법 국회 일정</li>
+   </ul>
+   <div class="scr">계 13:17 · 계 18:11–13<span>매매를 통제하는 체제와 큰 성의 상업</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 6 -->
+<section class="topic">
+ <div class="th"><span class="num">06</span><h3>자연재해 · 전염병</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 콩고 에볼라 주요 주(州) <span>출처: 콩고 보건부(Al Jazeera, 12/27)</span></div>
+<div class="vgrid"><div><div class="vlab">확진(명)</div>
+<div class="hb"><span>이투리</span><div class="tr"><i class="r" style="width:100%"></i></div><b>8,800+</b></div>
+<div class="hb"><span>노스키부</span><div class="tr"><i style="width:50%"></i></div><b>~4,400</b></div>
+<div class="hb"><span>전국</span><div class="tr"><i style="width:100%"></i></div><b>14,001</b></div></div>
+<div><div class="vlab">치명률</div>
+<div class="hb"><span>이투리</span><div class="tr"><i style="width:48%"></i></div><b>48%</b></div>
+<div class="hb"><span>노스키부</span><div class="tr"><i class="r" style="width:57%"></i></div><b>57%</b></div>
+<div class="hb"><span>전국</span><div class="tr"><i style="width:50%"></i></div><b>50%</b></div></div></div>
+<p class="cap">26개 주 가운데 8곳으로 번졌습니다. 5월 이후 의료시설 공격이 130건을 넘었습니다(WHO).</p></div>
+   <div class="item"><div class="d">2026.12.27 · 콩고민주공화국</div>
+    <h4><a rel="noopener" href="https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo">콩고 에볼라 확진 14,001명·사망 7,066명 — 하루 새 55명 확진, 45명 사망 늘어</a><span class="b bA">A</span></h4>
+    <p>지난 호의 26일 집계(13,946명·7,021명)에서 하루 만에 늘어난 수치입니다. 국경없는의사회는 의료시설에 대한 반복 공격으로 환자와 의료진이 달아나고 있다고 했고, 베니에서는 치료센터 방화를 시도한 청년 7명이 체포됐습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo">Al Jazeera</a> · <a rel="noopener" href="https://www.opb.org/article/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/">AP(OPB)</a></div></div>
+   <div class="nil">관측 기간 안에 규모 6.0 이상 지진 보도는 확인하지 못했습니다(미 지질조사국·VolcanoDiscovery 원문은 이 실행 환경에서 접속이 막혀 직접 대조하지 못함). 새 기근·인플레 수치 발표도 없었습니다.</div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>에볼라 국경 밖 확산 여부</li>
+    <li>WHO 연말 상황 보고</li>
+    <li>호르무즈 봉쇄발 유가·식량 가격</li>
+   </ul>
+   <div class="scr">눅 21:11 · 계 6:8<span>곳곳의 큰 지진과 기근과 전염병</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 7 -->
+<section class="topic">
+ <div class="th"><span class="num">07</span><h3>종교 통합 · 가톨릭</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 떼제 유럽 청년 모임(폴란드 우치) <span>출처: Vatican News(12/27)</span></div>
+<table class="mx"><tr><th>항목</th><th>내용</th></tr>
+<tr><td>일정</td><td>12/28 ~ 1/1, 5일간 (제49회)</td></tr>
+<tr><td>주최</td><td>떼제 공동체 — 여러 교파 수사가 함께 사는 초교파 공동체(1940 창립)</td></tr>
+<tr><td>참가</td><td>유럽 각지 18~35세, 여러 그리스도교 교파</td></tr>
+<tr><td>교황 메시지</td><td>파롤린 추기경 명의, “희망과 평화의 증인이 되라”</td></tr>
+<tr><td>주제</td><td>“너는 누구냐?” — 영성·대화·기술·문화</td></tr></table>
+<p class="cap">교황청은 이 모임을 “공동의 에큐메니컬 모임”이라 불렀습니다. 가톨릭 대교구가 주최하고 개신교·정교회 청년이 함께 기도하는 연례 행사입니다.</p></div>
+   <div class="item"><div class="d">2026.12.27–28 · 폴란드</div>
+    <h4><a rel="noopener" href="https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html">교황, 우치 떼제 초교파 청년 모임에 메시지 — “희망과 평화의 증인이 되라”</a><span class="b bA">A</span></h4>
+    <p>교황은 삼종기도에서 참가자들을 위해 기도해 달라고 했고, 크라예프스키 추기경(우치 대주교)의 환대에 감사했습니다. 유대인·정교회·개신교·가톨릭이 오래 이웃해 살아온 도시라는 점도 부각됐습니다. 교파를 넘는 청년 연합 행사에 교황이 공식 지지를 보낸 사례입니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html">Vatican News</a> · <a rel="noopener" href="https://osvnews.com/pope-leo-prays-that-2026-taize-meeting-strengthens-the-faith-of-young-participants">OSV News</a></div></div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>1/1 세계 평화의 날 메시지</li>
+    <li>떼제 모임 폐막 메시지와 2027 개최지</li>
+    <li>1월 그리스도인 일치 기도주간</li>
+   </ul>
+   <div class="scr">계 17:1–5 · 요 17:21<span>종교 체제에 대한 경고, 참된 하나 됨의 기도</span></div>
+  </aside>
+ </div>
+</section>
+
+<!-- 8 -->
+<section class="topic">
+ <div class="th"><span class="num">08</span><h3>세계 주요 인사들의 발언</h3></div>
+ <div class="tb">
+  <div class="news">
+<div class="viz"><div class="vt">INFOGRAPHIC · 이번 주 발언 지도 <span>편집 요약</span></div>
+<table class="mx"><tr><th>발언자</th><th>핵심 발언</th><th>대상</th><th>무게</th></tr>
+<tr><td>트럼프</td><td>쿠바 작전 “완벽”, 호르무즈 “완전 장악”</td><td>쿠바·이란</td><td><span class="dot d3"></span></td></tr>
+<tr><td>구테흐스</td><td>쿠바 공격은 “국제법 위반”</td><td>미국</td><td><span class="dot d3"></span></td></tr>
+<tr><td>푸충(中 대사)</td><td>“정글의 법칙은 인류 공동 이익을 해친다”</td><td>미국</td><td><span class="dot d2"></span></td></tr>
+<tr><td>헤그세스</td><td>“우리 해안 가까이 그런 무기 용납 못 해”</td><td>쿠바</td><td><span class="dot d2"></span></td></tr>
+<tr><td>쿠슈너</td><td>“명절 전 포로 3,400명 석방”</td><td>러·우</td><td><span class="dot d2"></span></td></tr></table>
+<p class="cap">● 국제 질서에 큰 함의 ◐ 주의 ○ 관찰 (편집 판단)</p></div>
+   <div class="item"><div class="d">2026.12.28 · 유엔·미국</div>
+    <h4><a rel="noopener" href="https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html">구테흐스 “쿠바 공격은 국제법 위반” — 트럼프는 “완벽한 작전”, 임박한 위협 증거는 없다고 인정</a><span class="b bB">B</span></h4>
+    <p>마크롱 대통령도 국제법 위반이라고 했습니다. 헤그세스 국방장관은 미국 해안 가까이의 드론 무기를 용납하지 않겠다고 했습니다.</p>
+    <div class="src">출처: <a rel="noopener" href="https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html">Yahoo News 라이브</a> · <a rel="noopener" href="https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709">NBC News</a></div></div>
+   <div class="nil">빌 게이츠, WHO·WEF 수장, 실리콘밸리 CEO의 새 공개 발언은 관측 기간 안에 확인하지 못했습니다.</div>
+  </div>
+  <aside class="side">
+   <h5>다음 호 관찰 포인트</h5>
+   <ul>
+    <li>유엔 사무총장·교황 신년 메시지</li>
+    <li>빅테크 CEO 신년 서한(AI·초지능)</li>
+    <li>새 의회의 전쟁권한 결의 움직임</li>
+   </ul>
+   <div class="scr">단 12:4 · 시 2:1–2<span>지식이 더하는 때, 열방이 분노하며 세상 군왕들이 나서는 때</span></div>
+  </aside>
+ </div>
+</section>
+
+<h2 class="sec">WATCHLIST · 장기 관찰 지표</h2>
+<table>
+ <tr><th>지표</th><th>이번 호 상태</th><th>추세</th><th>근거</th></tr>
+ <tr><td class="k">미–이란</td><td>직접 대화 서한 공개, 이란 거부</td><td class="arrow fl">■ 교착</td><td><a href="https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/" style="text-decoration:underline">Axios 인용</a></td></tr>
+ <tr><td class="k">호르무즈 해상</td><td>유조선 피격 선원 사망, 53척 묶임</td><td class="arrow up">▲ 악화</td><td><a href="https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954" style="text-decoration:underline">Gulf News</a></td></tr>
+ <tr><td class="k">아브라함 협정</td><td>아이젠코트 UAE 방문 준비</td><td class="arrow up">▲ 진전</td><td><a href="https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640" style="text-decoration:underline">JPost</a></td></tr>
+ <tr><td class="k">쿠슈너 리스크</td><td>포로 교환 2단계 임박, 조사 진전 없음</td><td class="arrow fl">■ 유지</td><td><a href="https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap" style="text-decoration:underline">Euronews</a></td></tr>
+ <tr><td class="k">미–쿠바·서반구</td><td>미국 타격, 쿠바 단교</td><td class="arrow up">▲ 신규 전선</td><td><a href="https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba" style="text-decoration:underline">Al Jazeera</a></td></tr>
+ <tr><td class="k">러–우 전쟁</td><td>공습 지속, 포로 교환·새해 휴전 예정</td><td class="arrow fl">■ 혼재</td><td><a href="https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns" style="text-decoration:underline">Euronews</a></td></tr>
+ <tr><td class="k">생체 디지털 신원</td><td>말레이시아 FDID 1/1, 獨 지갑 1/2</td><td class="arrow up">▲ 확산</td><td><a href="https://www.biometricupdate.com/202612/malaysia-links-foreign-travelers-biometrics-to-unique-immigration-ids" style="text-decoration:underline">Biometric Update</a></td></tr>
+ <tr><td class="k">화폐 통제</td><td>EU 국가 단위 암호자산 차단, GENIUS 규칙</td><td class="arrow up">▲ 강화</td><td><a href="https://home.treasury.gov/news/press-releases/sb0721" style="text-decoration:underline">美 재무부</a></td></tr>
+ <tr><td class="k">에볼라</td><td>확진 14,001명, 8개 주</td><td class="arrow up">▲ 확산</td><td><a href="https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo" style="text-decoration:underline">Al Jazeera</a></td></tr>
+</table>
+
+<h2 class="sec">SOURCES · 출처 및 편집 원칙</h2>
+<div class="srcs">
+ <div><b>이스라엘·쿠슈너</b>
+  <a href="https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/">Antiwar.com — 밴스·베선트 서한(Axios 인용)</a>
+  <a href="https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954">Gulf News — 오만 앞 유조선 피격</a>
+  <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640">JPost — 아이젠코트 UAE 방문 준비</a>
+  <a href="https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap">Euronews — 포로 700:700</a>
+ </div>
+ <div><b>안보</b>
+  <a href="https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba">Al Jazeera — 미국의 쿠바 타격</a>
+  <a href="https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law">Al Jazeera — 안보리 긴급회의</a>
+  <a href="https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns">Euronews — 젤렌스키 경고</a>
+ </div>
+ <div><b>통제·화폐·재해</b>
+  <a href="https://www.biometricupdate.com/202612/malaysia-links-foreign-travelers-biometrics-to-unique-immigration-ids">Biometric Update — 말레이시아 FDID</a>
+  <a href="https://home.treasury.gov/news/press-releases/sb0721">美 재무부 — GENIUS법 최종 규칙</a>
+  <a href="https://cryptoticker.io/en/crypto-market-december-29-2026/">CryptoTicker — EU 키르기스 차단</a>
+  <a href="https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo">Al Jazeera — 에볼라 14,000명</a>
+ </div>
+ <div><b>종교·발언</b>
+  <a href="https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html">Vatican News — 떼제 우치 모임</a>
+  <a href="https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html">Yahoo News — 구테흐스·트럼프</a>
+ </div>
+</div>
+<div class="principle"><b>편집 원칙</b> · 사실은 확인된 보도에서만 가져오고, 기사 문장을 옮기지 않고 요약했습니다. 신뢰도: <b>A</b> 통신사·공식기관 / <b>B</b> 주요 언론·연구기관 / <b>C</b> 단일 출처·관점 매체. 성경 본문은 묵상을 위한 참조이며, 특정 사건을 예언의 성취로 단정하지 않습니다. 이번 호 관측 기간(12/28 07:00 ~ 12/30 07:00)에 보도가 없는 영역은 ‘신규 없음’으로 밝히고, 지난 호에 싣지 않은 최근 배경 자료만 날짜와 함께 실었습니다.</div>
+
+<footer><span>ENDTIME DESK · Watchman Brief 2026-12 W5 · 수요일판</span><span>본 리포트의 무단 배포·복제를 금합니다.</span></footer>
+</main>
+
+</body>
+</html>
